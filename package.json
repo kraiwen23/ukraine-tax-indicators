@@ -1,0 +1,10 @@
+{
+  "name": "ukraine-tax-indicators",
+  "version": "1.0.0",
+  "description": "Ukrainian tax indicators 2025-2027: minimum wage, ESV, PDFO, military levy, FOP single tax and limits (JSON/CSV + JS)",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["ukraine", "tax", "fop", "esv", "minimum-wage", "pdfo", "dataset"],
+  "homepage": "https://ua-fop-calc.pages.dev/2027/",
+  "repository": "github:kraiwen23/ukraine-tax-indicators"
+}
