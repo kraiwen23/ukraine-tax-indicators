@@ -1,0 +1,4 @@
+year,status,min_wage,subsistence_min_able,esv_rate,esv_min_month,esv_min_quarter,esv_max_base,esv_max_month,pdfo_rate,military_levy_rate,min_wage_net,fop1_single_tax_max,fop2_single_tax_max,fop3_single_tax_rate,fop3_single_tax_rate_vat,fop12_military_levy,fop3_military_levy_rate,fop1_limit,fop2_limit,fop3_limit
+2025,law,8000,3028,0.22,1760.0,5280.0,160000,35200.0,0.18,0.05,6160.0,302.8,1600.0,0.05,0.03,800.0,0.01,1336000,6672000,9336000
+2026,law,8647,3328,0.22,1902.34,5707.02,172940,38046.8,0.18,0.05,6658.19,332.8,1729.4,0.05,0.03,864.7,0.01,1444049,7211598,10091049
+2027,"draft budget bill #16000, first reading",9546,3691,0.22,2100.12,6300.36,190920,42002.4,0.18,0.05,7350.42,369.1,1909.2,0.05,0.03,954.6,0.01,1594182,7961364,11140182
