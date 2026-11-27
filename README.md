@@ -31,6 +31,8 @@ minimum wage, ESV (social contribution), PDFO, military levy, single tax for FOP
 - [Податки ФОП 2027 — калькулятор 1, 2, 3 групи](https://ua-fop-calc.pages.dev/fop/2027/?ref=github)
 - [Мінімальна зарплата 2027 — скільки на руки](https://ua-fop-calc.pages.dev/minimalna-zarplata-2027/?ref=github)
 - [ЄСВ для ФОП у 2027 році](https://ua-fop-calc.pages.dev/esv-2027/?ref=github)
+- [Прожитковий мінімум 2027 за категоріями](https://ua-fop-calc.pages.dev/prozhytkovyi-minimum-2027/?ref=github)
+- [Податкова соціальна пільга 2027](https://ua-fop-calc.pages.dev/podatkova-sotsialna-pilha-2027/?ref=github)
 - [Зарплата на руки 2026](https://ua-fop-calc.pages.dev/zarplata/?ref=github)
 - [Калькулятор ФОП 2026](https://ua-fop-calc.pages.dev/fop/?ref=github)
 - [Розмитнення авто 2026](https://ua-fop-calc.pages.dev/rozmytnennia-avto/?ref=github)
