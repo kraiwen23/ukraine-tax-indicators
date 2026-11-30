@@ -28,14 +28,22 @@ minimum wage, ESV (social contribution), PDFO, military levy, single tax for FOP
 
 ## Онлайн-калькулятори / Online calculators
 
-- [Податки ФОП 2027 — калькулятор 1, 2, 3 групи](https://ua-fop-calc.pages.dev/fop/2027/?ref=github)
-- [Мінімальна зарплата 2027 — скільки на руки](https://ua-fop-calc.pages.dev/minimalna-zarplata-2027/?ref=github)
-- [ЄСВ для ФОП у 2027 році](https://ua-fop-calc.pages.dev/esv-2027/?ref=github)
-- [Прожитковий мінімум 2027 за категоріями](https://ua-fop-calc.pages.dev/prozhytkovyi-minimum-2027/?ref=github)
-- [Податкова соціальна пільга 2027](https://ua-fop-calc.pages.dev/podatkova-sotsialna-pilha-2027/?ref=github)
-- [Зарплата на руки 2026](https://ua-fop-calc.pages.dev/zarplata/?ref=github)
-- [Калькулятор ФОП 2026](https://ua-fop-calc.pages.dev/fop/?ref=github)
-- [Розмитнення авто 2026](https://ua-fop-calc.pages.dev/rozmytnennia-avto/?ref=github)
+- [Податки ФОП 2027 — калькулятор 1, 2, 3 групи](https://podatkyua.com/fop/2027/?ref=github)
+- [Мінімальна зарплата 2027 — скільки на руки](https://podatkyua.com/minimalna-zarplata-2027/?ref=github)
+- [ЄСВ для ФОП у 2027 році](https://podatkyua.com/esv-2027/?ref=github)
+- [Прожитковий мінімум 2027 за категоріями](https://podatkyua.com/prozhytkovyi-minimum-2027/?ref=github)
+- [Податкова соціальна пільга 2027](https://podatkyua.com/podatkova-sotsialna-pilha-2027/?ref=github)
+- [Зарплата на руки 2026](https://podatkyua.com/zarplata/?ref=github)
+- [Калькулятор ФОП 2026](https://podatkyua.com/fop/?ref=github)
+- [Розмитнення авто 2026](https://podatkyua.com/rozmytnennia-avto/?ref=github)
+
+## Віджети для сайту / Embeddable widgets
+
+Безкоштовні iframe-віджети з актуальними ставками (оновлюються автоматично): податки ФОП 1–3 групи (ЄП, ВЗ, ЄСВ) і зарплата на руки. Free iframe widgets with up-to-date rates — code and preview: **[podatkyua.com/vidzhet](https://podatkyua.com/vidzhet/?ref=github)**
+
+```html
+<iframe src="https://podatkyua.com/vidzhet/fop/" width="100%" height="520" loading="lazy" style="border:0;max-width:520px" title="Калькулятор податків ФОП"></iframe>
+```
 
 ## Використання / Usage
 
